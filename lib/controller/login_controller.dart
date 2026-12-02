@@ -5,7 +5,7 @@ import 'package:pas_mobile/routes.dart';
 import 'package:http/http.dart' as http;
 
 class LoginController extends GetxController {
-  // Your controller logic here
+
   TextEditingController txtUsername = TextEditingController();
   TextEditingController txtPassword = TextEditingController();
 
@@ -33,17 +33,16 @@ class LoginController extends GetxController {
           loginModel.value = loginModelFromJson(response.body);
 
           if (loginModel.value?.status == true) {
-            Get.snackbar("berhasil", loginModel.value!.message.toString());
+            Get.snackbar("berhasil", loginModel.value!.message);
             Get.offNamed(Routes.menudrawerpage);
           } else {
-            Get.snackbar("gagal", loginModel.value!.message.toString());
+            Get.snackbar("gagal", loginModel.value!.message);
           }
         }else {
           Get.snackbar("gagal", "cek internet connection");
         }
       }catch (e){
         Get.snackbar("gagal", e.toString());
-        print("error nya "+e.toString());
       }
     }
   }

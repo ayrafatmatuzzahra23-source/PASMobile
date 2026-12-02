@@ -26,7 +26,7 @@ class MyButton extends StatelessWidget {
         text,
         style: const TextStyle(
           fontSize: 18,
-          color: Color.fromARGB(255, 116, 110, 110),
+          color: Color.fromARGB(255, 81, 78, 78),
           fontWeight: FontWeight.bold,
         ),
       ),

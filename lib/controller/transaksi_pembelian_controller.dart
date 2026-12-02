@@ -1,3 +1,4 @@
+import 'package:flutter/widgets.dart';
 import 'package:get/get.dart';
 
 class TransaksiPembelianController extends GetxController {
@@ -6,6 +7,7 @@ class TransaksiPembelianController extends GetxController {
   late String deskripsi;
   late String gambar;
   var jumlah = 0.0.obs;
+  TextEditingController txtJumlah = TextEditingController();
   var hargaMakanan = 0.0.obs;
   var jumlahPPN = 0.0.obs;
   var totalBayar = 0.0.obs;

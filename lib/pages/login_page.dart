@@ -14,7 +14,6 @@ class LoginPage extends StatelessWidget {
     return Scaffold(
       backgroundColor: Colors.teal,
       appBar: AppBar(
-        centerTitle: true,
         backgroundColor: Colors.teal,
         title: Text(
           "Login Page",
@@ -32,8 +31,7 @@ class LoginPage extends StatelessWidget {
             children: [
               Container(
                 margin: EdgeInsets.all(10),
-                child: 
-                MyTextField(
+                child: MyTextField(
                   controller: controller.txtUsername,
                   myHint: "Username",
                   radius: 5,
@@ -41,8 +39,7 @@ class LoginPage extends StatelessWidget {
               ),
               Container(
                 margin: EdgeInsets.all(10),
-                child: 
-                MyTextField(
+                child: MyTextField(
                   controller: controller.txtPassword,
                   myHint: "Sandi",
                   radius: 5,
@@ -52,10 +49,6 @@ class LoginPage extends StatelessWidget {
               Container(
                 margin: EdgeInsets.all(10),
                 child: 
-                Obx(
-                  () => controller.isLoading.value ? Center(
-                    child: CircularProgressIndicator(),
-                  ) :
                 MyButton(
                   text: "Masuk",
                   buttonColor: const Color.fromARGB(255, 255, 255, 255),
@@ -65,7 +58,6 @@ class LoginPage extends StatelessWidget {
                   },
                 ),
               ),
-            ),
             ],
           ),
         ),
